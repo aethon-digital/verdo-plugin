@@ -10,24 +10,8 @@ link with the team and makes the call there.
 
 ## Setup
 
-1. Get a Verdo API key: **verdo.ink/dashboard/settings → API Keys → Create**
-2. Save it:
-   ```bash
-   mkdir -p ~/.verdo-mcp
-   echo "YOUR_KEY_HERE" > ~/.verdo-mcp/api_key
-   chmod 600 ~/.verdo-mcp/api_key
-   ```
-3. Add to your Claude Desktop config (`claude_desktop_config.json`):
-   ```json
-   {
-     "mcpServers": {
-       "verdo": {
-         "command": "npx",
-         "args": ["-y", "verdo-mcp"]
-       }
-     }
-   }
-   ```
+Install this plugin from the [Claude directory](https://claude.ai/directory). Enter your Verdo API key
+when prompted (get one at **verdo.ink/dashboard/settings → API Keys → Create**).
 
 ## Tools
 
