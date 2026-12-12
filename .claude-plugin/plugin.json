@@ -1,13 +1,14 @@
 {
   "name": "verdo-team-decisions",
-  "version": "1.1.0",
+  "version": "1.2.1",
   "license": "MIT",
-  "description": "Propose team decisions in Verdo and follow them. The agent proposes, a person decides: no tool invites people, sends notifications, or closes a decision.",
+  "description": "Propose team decisions in Verdo, follow them and look up past ones. The agent proposes, a person decides: no tool invites people, sends notifications, or closes a decision. Past decisions are records, not consent to repeat them.",
   "author": {
     "name": "Aethon Digital"
   },
+  "icon": "./.claude-plugin/icon.png",
   "homepage": "https://verdo.ink",
-  "repository": "https://github.com/aethon-digital/SETTLE-APP/tree/main/plugins/verdo-plugin",
+  "repository": "https://github.com/aethon-digital/verdo-plugin",
   "supportUrl": "https://verdo.ink/support",
   "privacyPolicyUrl": "https://verdo.ink/privacy",
   "termsOfServiceUrl": "https://verdo.ink/terms",
@@ -16,7 +17,7 @@
     "verdo_api_key": {
       "type": "string",
       "title": "Verdo API Key",
-      "description": "Your Verdo workspace API key. Get one at verdo.ink/dashboard/settings > API Keys > Create.",
+      "description": "Your Verdo workspace API key. Create one in the Verdo dashboard under Settings, then API Keys.",
       "sensitive": true
     }
   }
